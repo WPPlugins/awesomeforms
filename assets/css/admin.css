@@ -1,0 +1,26 @@
+.awesomeforms-admin .awesomeforms-card,
+.awesomeforms-admin .awesomeforms-account {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 12px 16px;
+	margin: 16px 0;
+	max-width: 760px;
+}
+.awesomeforms-admin .awesomeforms-account {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+.awesomeforms-admin .awesomeforms-inline { display: inline-block; margin: 0; }
+.awesomeforms-admin .awesomeforms-actions { white-space: nowrap; }
+.awesomeforms-admin .awesomeforms-create { margin: 12px 0 16px; }
+.awesomeforms-admin .awesomeforms-advanced { margin-top: 16px; }
+.awesomeforms-admin .awesomeforms-shortcode { user-select: all; }
+.awesomeforms-admin .awesomeforms-migration-forms,
+.awesomeforms-admin .awesomeforms-migration-report { max-width: 760px; }
+.awesomeforms-admin .awesomeforms-migration-run progress { width: 200px; vertical-align: middle; }
+.awesomeforms-admin .awesomeforms-switchover { max-width: 960px; }
+.awesomeforms-admin .awesomeforms-switched { color: #00a32a; }
+.awesomeforms-admin .awesomeforms-picker { margin: 12px 0; }
+.awesomeforms-widget .count { color: #646970; }

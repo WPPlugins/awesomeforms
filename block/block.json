@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "awesomeforms/form",
+	"title": "AwesomeFor.ms",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Show one of your AwesomeFor.ms forms.",
+	"keywords": [ "form", "formulaire", "survey", "inscription" ],
+	"textdomain": "awesomeforms",
+	"attributes": {
+		"formUuid": { "type": "string", "default": "" },
+		"title": { "type": "string", "default": "" },
+		"height": { "type": "number", "default": 600 },
+		"mode": { "type": "string", "enum": [ "inline", "popup" ], "default": "inline" },
+		"buttonText": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js"
+}
